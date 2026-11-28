@@ -48,6 +48,24 @@
       </value>
     </match>
   </Operation>
+  <!-- Trash bins come after Progression: Furniture's Architecture -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
+      <value>
+        <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
   <!-- The old large and small bins are hidden (Defs/HiddenDesignators.xml), so they no longer unlock from research -->
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[defName="Bin_Large" or defName="Bin_Small"]/researchPrerequisites</xpath>

@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- ProgressionLESS: Storage folds the barrels project into Crates and chests: trash bins come after it -->
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]</xpath>
-    <value>
-      <prerequisites>
+  <!-- ProgressionLESS: Storage folds the barrels project into Medieval storage: trash bins come after it -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
+      <value>
         <li>Ferny_Boxes</li>
-      </prerequisites>
-    </value>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Ferny_Boxes</li>
+        </prerequisites>
+      </value>
+    </nomatch>
   </Operation>
 </Patch>

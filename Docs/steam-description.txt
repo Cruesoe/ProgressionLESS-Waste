@@ -6,7 +6,7 @@
 [list]
 [*]Colonists pack the filth they clean into trash, which looks different in each era.
 [*]Trash bins, dumpsters and a garbage truck manage it across the eras.
-[*]With Vanilla Furniture Expanded's waste disposal, its bins become a Medieval trash bin project, after Progression: Storage's barrels or ProgressionLESS: Storage's crates and chests when those exist.
+[*]With Vanilla Furniture Expanded's waste disposal, its bins become a Medieval trash bin project, after Progression: Storage's barrels or ProgressionLESS: Storage's medieval storage when those exist.
 [/list]
 
 [h2]Why "LESS"?[/h2]
