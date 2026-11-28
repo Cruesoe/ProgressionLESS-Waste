@@ -34,9 +34,12 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
       <steamWorkshopUrl>steam://url/CommunityFilePage/3834891951</steamWorkshopUrl>
     </li>
     <li>
-      <packageId>Mehni.PickUpAndHaul</packageId>
+      <packageId>Memegoddess.PickUpAndHaul</packageId>
+      <alternativePackageIds>
+        <li>Mehni.PickUpAndHaul</li>
+      </alternativePackageIds>
       <displayName>Pick Up And Haul</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/1279012058</steamWorkshopUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3526273433</steamWorkshopUrl>
     </li>
   </modDependencies>
   <incompatibleWith>
@@ -50,6 +53,7 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ludeon.RimWorld.Odyssey</li>
     <li>brrainz.harmony</li>
+    <li>Memegoddess.PickUpAndHaul</li>
     <li>Mehni.PickUpAndHaul</li>
     <li>VanillaExpanded.Recycling</li>
     <li>groovy.visualprogression.framework</li>
