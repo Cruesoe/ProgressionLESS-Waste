@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- RESEARCH: VFE's waste disposal becomes the medieval "Trash bin" project -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/label</xpath>
     <value>
@@ -36,7 +35,7 @@
       </tags>
     </value>
   </Operation>
-  <!-- If Progression: Storage's barrels project exists (needs a specific mod combo), trash bins come after barrels -->
+  <!-- Progression: Storage's barrels project exists only with certain mods; trash bins come after it -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Barrels"]</xpath>
     <match Class="PatchOperationAdd">
@@ -48,7 +47,6 @@
       </value>
     </match>
   </Operation>
-  <!-- Trash bins come after Progression: Furniture's Architecture -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
     <match Class="PatchOperationAdd">
@@ -66,7 +64,7 @@
       </value>
     </nomatch>
   </Operation>
-  <!-- The old large and small bins are hidden (Defs/HiddenDesignators.xml), so they no longer unlock from research -->
+  <!-- The old large and small bins are hidden, so they no longer unlock from research -->
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[defName="Bin_Large" or defName="Bin_Small"]/researchPrerequisites</xpath>
   </Operation>

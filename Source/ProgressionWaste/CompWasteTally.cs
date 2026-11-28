@@ -10,7 +10,7 @@ namespace ProgressionWaste
         }
     }
 
-    /// <summary>Per-pawn tally of filth cleaned since the last time they packed trash.</summary>
+    // Filth cleaned since the pawn last packed trash
     public class CompWasteTally : ThingComp
     {
         public int tally;

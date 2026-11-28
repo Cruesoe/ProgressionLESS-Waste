@@ -6,7 +6,6 @@ using Verse;
 
 namespace GarbageTruckCompactor
 {
-    /// <summary>Adds a gizmo to the garbage truck that compacts the trash in its cargo into trash bricks.</summary>
     public class CompTruckCompactor : VehicleComp
     {
         private CompProperties_TruckCompactor Props => (CompProperties_TruckCompactor)props;

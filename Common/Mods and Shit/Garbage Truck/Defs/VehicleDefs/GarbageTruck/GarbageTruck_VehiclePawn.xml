@@ -11,7 +11,7 @@
       <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
       <shaderType>CutoutComplexPattern</shaderType>
       <drawSize>(4,7)</drawSize>
-      <color>(130, 146, 122)</color> <!-- RGB value for default color -->
+      <color>(130, 146, 122)</color>
       <colorTwo>(79, 69, 60)</colorTwo>
       <colorThree>(79, 163, 37)</colorThree>
       <tiles>1</tiles>
@@ -23,7 +23,7 @@
 
     <buildDef>GT_GarbageTruckVehicle_Blueprint</buildDef>
 
-    <size>(3,6)</size> <!-- hitbox size -->
+    <size>(3,6)</size>
 
     <vehicleCategory>Transport</vehicleCategory>
     <techLevel>Industrial</techLevel>
@@ -49,7 +49,7 @@
       <li>
         <start>IgnitionOn</start>
         <stop>IgnitionOff</stop>
-        <value>VVE_VehicleEngineBigTruck</value> <!-- VVE_VehicleEngineMuscleCar VVE_VehicleEngineHeavy -->
+        <value>VVE_VehicleEngineBigTruck</value>
       </li>
     </soundSustainersOnEvent>
 
@@ -61,8 +61,8 @@
       <customRoadCosts AssignDefaults = "0.3"/> <!-- Bigger number = slower -->
       <diagonalRotation>true</diagonalRotation>
       <manhunterTargetsVehicle>false</manhunterTargetsVehicle>
-      <worldSpeedMultiplier>1.2</worldSpeedMultiplier> <!-- Speed on World Map. Bigger number = slower -->
-      <winterSpeedMultiplier>2.1</winterSpeedMultiplier> <!-- Speed on snowy terrain. Bigger number = slower -->
+      <worldSpeedMultiplier>1.2</worldSpeedMultiplier> <!-- World map speed; bigger number = slower -->
+      <winterSpeedMultiplier>2.1</winterSpeedMultiplier> <!-- Snow speed; bigger number = slower -->
 
       <roles>
         <li>
@@ -81,7 +81,7 @@
             </cells>
           </hitbox>
         </li>
-        <li> <!-- Delete entire <li> if not needed -->
+        <li>
           <key>passenger</key>
           <label>Passenger</label>
           <slots>1</slots>
