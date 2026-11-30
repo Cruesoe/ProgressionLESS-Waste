@@ -52,14 +52,14 @@
     <match Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]/prerequisites</xpath>
       <value>
-        <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+        <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="MF_WasteDisposal"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+          <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
         </prerequisites>
       </value>
     </nomatch>
