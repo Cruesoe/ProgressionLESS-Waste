@@ -2,15 +2,7 @@ using Verse;
 
 namespace ProgressionWaste
 {
-    public class CompProperties_WasteTally : CompProperties
-    {
-        public CompProperties_WasteTally()
-        {
-            compClass = typeof(CompWasteTally);
-        }
-    }
-
-    /// <summary>Per-pawn tally of filth cleaned since the last time they packed trash.</summary>
+    // Filth cleaned since the pawn last packed trash
     public class CompWasteTally : ThingComp
     {
         public int tally;

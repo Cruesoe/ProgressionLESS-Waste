@@ -6,10 +6,7 @@ using Verse.AI;
 
 namespace ProgressionWaste
 {
-    /// <summary>
-    /// Vanilla cleaning, plus a per-colonist tally. Once the tally reaches the setting the pawn spends
-    /// four seconds packing the filth into trash, then hauls it to storage.
-    /// </summary>
+    // Vanilla cleaning plus a per-colonist tally; at the set count the pawn packs the filth into trash and hauls it
     public class JobDriver_CleanFilthPacking : JobDriver
     {
         private const int PackTicks = 240; // four seconds
@@ -84,7 +81,6 @@ namespace ProgressionWaste
             clean.JumpIf(() => clean.actor.jobs.curJob.GetTarget(TargetIndex.A).Thing?.Destroyed ?? false, initExtractTargetFromQueue);
             yield return clean;
 
-            // Not enough filth tallied yet: carry on cleaning.
             yield return Toils_Jump.JumpIf(initExtractTargetFromQueue, () => comp == null || !comp.CanPack);
 
             Toil startPacking = ToilMaker.MakeToil("StartPacking");
