@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li>Common</li>
+    <li>1.6</li>
+    <li IfModActive="groovy.visualprogression.framework">Common/Mods and Shit/VisualProgressionFramework</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods and Shit/Garbage Truck</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">1.6/Mods and Shit/Garbage Truck</li>
+    <li IfModActive="dankpyon.medieval.overhaul,reel.expanded.storage" IfModActiveAll="VanillaExpanded.VFECore,adaptive.storage.framework,cruesoe.progressionlessstorage">Common/Mods and Shit/ProgressionLESS Storage</li>
+    <li IfModActiveAll="VanillaExpanded.VFECore,adaptive.storage.framework">Common/Mods and Shit/Adaptive Trash Storage</li>
+  </v1.6>
   <v1.7>
     <li>/</li>
     <li>Common</li>
     <li>1.7</li>
+    <li IfModActive="groovy.visualprogression.framework">Common/Mods and Shit/VisualProgressionFramework</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods and Shit/Garbage Truck</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">1.7/Mods and Shit/Garbage Truck</li>
     <li IfModActive="dankpyon.medieval.overhaul,reel.expanded.storage" IfModActiveAll="VanillaExpanded.VFECore,adaptive.storage.framework,cruesoe.progressionlessstorage">Common/Mods and Shit/ProgressionLESS Storage</li>

@@ -4,7 +4,7 @@
 
 [h2]Features[/h2]
 [list]
-[*]Colonists pack the filth they clean into trash, which looks different in each era.
+[*]Colonists pack the filth they clean into trash, which looks different in each era with Visual Progression Framework.
 [*]Trash bins, dumpsters and a garbage truck manage it across the eras.
 [*]With Vanilla Furniture Expanded's waste disposal, its bins become a Medieval trash bin project, after Progression: Storage's barrels or ProgressionLESS: Storage's medieval storage, and after ProgressionLESS: Furniture's Architecture, when those exist.
 [/list]
@@ -13,8 +13,9 @@
 Progression: Waste adds just [b]1 research project[/b], [b]Dumpsters[/b] (Industrial, with Adaptive Storage Framework and Vanilla Furniture Expanded), and this fork keeps it. It completes the ProgressionLESS set, so any later research changes have a home.
 
 [h2]Compatibility[/h2]
-Needs Harmony, Vanilla Recycling Expanded, Visual Progression Framework and Pick Up And Haul. Supports:
+Needs Harmony, Vanilla Recycling Expanded, and Pick Up And Haul or Hauler's Dream. Supports:
 [list]
+[*]Visual Progression Framework (1.7)
 [*]Vanilla Furniture Expanded
 [*]Adaptive Storage Framework
 [*]Vanilla Vehicles Expanded
@@ -22,6 +23,4 @@ Needs Harmony, Vanilla Recycling Expanded, Visual Progression Framework and Pick
 [*]Reel's Expanded Storage
 [*]ProgressionLESS: Storage and Progression: Storage
 [/list]
-RimWorld 1.7 only, as Visual Progression Framework has no 1.6 version.
-
 [b]Replaces the original. Don't use both.[/b]
