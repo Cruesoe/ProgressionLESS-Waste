@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using PickUpAndHaul;
 using RimWorld;
 using Verse;
 using Verse.AI;
@@ -111,18 +110,18 @@ namespace ProgressionWaste
             yield return Toils_Jump.Jump(initExtractTargetFromQueue);
         }
 
-        // Pick Up And Haul carries it in the pawn's inventory and unloads it at the best storage.
-        // Pawns who can't haul, or without PUAH's comp, drop it where they stand.
+        // Pick Up And Haul or Hauler's Dream carries it in the pawn's inventory and unloads it at the best storage.
+        // Pawns who can't haul, or without either mod's comp, drop it where they stand.
         private void StoreTrash(Thing trash)
         {
-            CompHauledToInventory hauled = pawn.TryGetComp<CompHauledToInventory>();
+            ThingComp hauled = HauledInventory.CompFor(pawn);
             if (hauled == null || pawn.WorkTagIsDisabled(WorkTags.Hauling))
             {
                 GenPlace.TryPlaceThing(trash, pawn.Position, pawn.Map, ThingPlaceMode.Near);
                 return;
             }
             pawn.inventory.GetDirectlyHeldThings().TryAddOrTransfer(trash, true);
-            hauled.RegisterHauledItem(trash);
+            HauledInventory.Register(hauled, trash);
         }
 
         public override void ExposeData()

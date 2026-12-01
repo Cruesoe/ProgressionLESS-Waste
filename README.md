@@ -2,7 +2,7 @@
 
 **All the Progression goodness, less research.**
 
-Colonists pack the filth they clean into trash, which looks different in each era, with trash bins, dumpsters and a garbage truck to manage it.
+Colonists pack the filth they clean into trash, with trash bins, dumpsters and a garbage truck to manage it. With Visual Progression Framework, trash looks different in each era.
 
 The "LESS" is less research: Progression: Waste adds just one research project, Dumpsters, and this fork keeps it. It completes the ProgressionLESS set, so any later research changes have a home.
 

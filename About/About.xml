@@ -5,11 +5,12 @@
   <packageId>cruesoe.progressionlesswaste</packageId>
   <modVersion>261130</modVersion>
   <supportedVersions>
+    <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
   <description>All the Progression goodness, less research.
 
-Colonists pack the filth they clean into trash, which looks different in each era, with trash bins, dumpsters and a garbage truck to manage it.
+Colonists pack the filth they clean into trash, with trash bins, dumpsters and a garbage truck to manage it. With Visual Progression Framework, trash looks different in each era.
 
 The "LESS" is less research: Progression: Waste adds just one research project, Dumpsters, and this fork keeps it. It completes the ProgressionLESS set, so any later research changes have a home.
 
@@ -29,16 +30,12 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
       <steamWorkshopUrl>steam://url/CommunityFilePage/3155781848</steamWorkshopUrl>
     </li>
     <li>
-      <packageId>groovy.visualprogression.framework</packageId>
-      <displayName>Visual Progression Framework</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/3834891951</steamWorkshopUrl>
-    </li>
-    <li>
       <packageId>Memegoddess.PickUpAndHaul</packageId>
       <alternativePackageIds>
         <li>Mehni.PickUpAndHaul</li>
+        <li>giwaffed.HaulersDream</li>
       </alternativePackageIds>
-      <displayName>Pick Up And Haul</displayName>
+      <displayName>Pick Up And Haul or Hauler's Dream</displayName>
       <steamWorkshopUrl>steam://url/CommunityFilePage/3526273433</steamWorkshopUrl>
     </li>
   </modDependencies>
@@ -55,6 +52,7 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>brrainz.harmony</li>
     <li>Memegoddess.PickUpAndHaul</li>
     <li>Mehni.PickUpAndHaul</li>
+    <li>giwaffed.HaulersDream</li>
     <li>VanillaExpanded.Recycling</li>
     <li>groovy.visualprogression.framework</li>
     <li>OskarPotocki.VanillaVehiclesExpanded</li>
