@@ -110,18 +110,14 @@ namespace ProgressionWaste
             yield return Toils_Jump.Jump(initExtractTargetFromQueue);
         }
 
-        // Pick Up And Haul or Hauler's Dream carries it in the pawn's inventory and unloads it at the best storage.
-        // Pawns who can't haul, or without either mod's comp, drop it where they stand.
+        // A hauling mod carries it in the pawn's inventory and unloads it at the best storage.
+        // Pawns who can't haul, or without a hauling mod's comp, drop it where they stand.
         private void StoreTrash(Thing trash)
         {
-            ThingComp hauled = HauledInventory.CompFor(pawn);
-            if (hauled == null || pawn.WorkTagIsDisabled(WorkTags.Hauling))
+            if (pawn.WorkTagIsDisabled(WorkTags.Hauling) || !HauledInventory.TryStore(pawn, trash))
             {
                 GenPlace.TryPlaceThing(trash, pawn.Position, pawn.Map, ThingPlaceMode.Near);
-                return;
             }
-            pawn.inventory.GetDirectlyHeldThings().TryAddOrTransfer(trash, true);
-            HauledInventory.Register(hauled, trash);
         }
 
         public override void ExposeData()

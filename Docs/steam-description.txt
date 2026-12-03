@@ -13,11 +13,11 @@
 Progression: Waste adds just [b]1 research project[/b], [b]Dumpsters[/b] (Industrial, with Adaptive Storage Framework and Vanilla Furniture Expanded), and this fork keeps it. It completes the ProgressionLESS set, so any later research changes have a home.
 
 [h2]Compatibility[/h2]
-Needs Harmony, Vanilla Recycling Expanded, and Pick Up And Haul or Hauler's Dream.
+Needs Harmony, Vanilla Recycling Expanded, and Pick Up And Haul (any version, including Pick Up And Haul - Reworked) or Hauler's Dream.
 
 Recommended, as the way this mod is meant to be played:
 [list]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]Pick Up And Haul[/url] (on 1.7, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433]Pick Up And Haul - Continued[/url]), so colonists carry packed trash straight to storage
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]Pick Up And Haul[/url] (on 1.7, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433]Pick Up And Haul - Continued[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3813653998]Pick Up And Haul - Reworked[/url]), so colonists carry packed trash straight to storage
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834891951]Visual Progression Framework[/url] (1.7), so trash looks different in each era
 [/list]
 Supports:
