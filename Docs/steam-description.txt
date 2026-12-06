@@ -30,3 +30,6 @@ Supports:
 [*]ProgressionLESS: Storage and Progression: Storage
 [/list]
 [b]Replaces the original. Don't use both.[/b]
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
